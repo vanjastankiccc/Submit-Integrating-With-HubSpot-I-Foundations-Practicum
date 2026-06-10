@@ -1,0 +1,29 @@
+doctype html
+html(lang="en")
+  head
+    meta(charset="UTF-8")
+    meta(name="viewport" content="width=device-width, initial-scale=1.0")
+    title= title
+    link(rel="stylesheet" href="/css/style.css")
+  body
+    header
+      h1 Custom Object Records
+      a.btn(href="/update-cobj") + Add to this table
+
+    main
+      if records && records.length
+        table
+          thead
+            tr
+              th #
+              each prop in properties
+                th= prop.charAt(0).toUpperCase() + prop.slice(1)
+          tbody
+            each record, index in records
+              tr
+                td= index + 1
+                each prop in properties
+                  td= record.properties[prop] || '—'
+      else
+        p.empty No records found. 
+          a(href="/update-cobj") Add the first one!

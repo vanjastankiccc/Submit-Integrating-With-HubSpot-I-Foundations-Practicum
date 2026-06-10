@@ -1,0 +1,144 @@
+/* ─── Reset & Base ──────────────────────────────────────────────────────────── */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  background: #f5f7fa;
+  color: #2d3748;
+  min-height: 100vh;
+}
+
+/* ─── Header ─────────────────────────────────────────────────────────────────── */
+header {
+  background: #ff7a59;       /* HubSpot orange */
+  color: #fff;
+  padding: 1.25rem 2rem;
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  box-shadow: 0 2px 6px rgba(0,0,0,.15);
+}
+
+header h1 {
+  font-size: 1.4rem;
+  font-weight: 700;
+  flex: 1;
+}
+
+/* ─── Buttons & Links ────────────────────────────────────────────────────────── */
+.btn {
+  display: inline-block;
+  background: #fff;
+  color: #ff7a59;
+  padding: .5rem 1.1rem;
+  border-radius: 6px;
+  font-weight: 600;
+  font-size: .9rem;
+  text-decoration: none;
+  border: none;
+  cursor: pointer;
+  transition: background .2s, color .2s;
+}
+
+.btn:hover {
+  background: #ffe8e2;
+}
+
+button.btn {
+  background: #ff7a59;
+  color: #fff;
+  padding: .65rem 1.4rem;
+  font-size: 1rem;
+  margin-top: .5rem;
+}
+
+button.btn:hover { background: #ff5c38; }
+
+.back-link {
+  color: #fff;
+  text-decoration: none;
+  font-size: .9rem;
+  opacity: .9;
+}
+.back-link:hover { opacity: 1; text-decoration: underline; }
+
+/* ─── Main content ───────────────────────────────────────────────────────────── */
+main {
+  max-width: 960px;
+  margin: 2rem auto;
+  padding: 0 1.5rem;
+}
+
+/* ─── Table ──────────────────────────────────────────────────────────────────── */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #fff;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 1px 8px rgba(0,0,0,.08);
+}
+
+thead {
+  background: #ff7a59;
+  color: #fff;
+}
+
+th, td {
+  padding: .85rem 1rem;
+  text-align: left;
+  font-size: .92rem;
+}
+
+th { font-weight: 600; letter-spacing: .03em; }
+
+tbody tr:nth-child(even) { background: #fdf3f0; }
+tbody tr:hover { background: #ffe8e2; }
+
+.empty {
+  text-align: center;
+  color: #718096;
+  margin-top: 3rem;
+  font-size: 1.05rem;
+}
+.empty a { color: #ff7a59; }
+
+/* ─── Form ───────────────────────────────────────────────────────────────────── */
+.record-form {
+  background: #fff;
+  border-radius: 10px;
+  padding: 2rem;
+  box-shadow: 0 1px 8px rgba(0,0,0,.08);
+  max-width: 560px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: .4rem;
+  margin-bottom: 1.25rem;
+}
+
+label {
+  font-weight: 600;
+  font-size: .9rem;
+  color: #4a5568;
+}
+
+input[type="text"],
+textarea {
+  border: 1px solid #cbd5e0;
+  border-radius: 6px;
+  padding: .55rem .8rem;
+  font-size: .95rem;
+  font-family: inherit;
+  transition: border-color .2s;
+  resize: vertical;
+}
+
+input[type="text"]:focus,
+textarea:focus {
+  outline: none;
+  border-color: #ff7a59;
+  box-shadow: 0 0 0 3px rgba(255,122,89,.15);
+}
